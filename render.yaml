@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: aligo-relay
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: ALIGO_API_KEY
+        sync: false
+      - key: ALIGO_USER_ID
+        sync: false
+      - key: ALLOWED_ORIGIN
+        value: https://zimpang.com
